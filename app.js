@@ -12,7 +12,7 @@ var app = express();
 app.get('/', function (req, res) {
   console.log("in app.js.  The root route has been hit ...")
   res.status(200)
-  res.send('Hello World - from my new Geog 576 node.js express app!');
+  res.send('Hello World - from my new Geog 576 node.js express app!!!!!!!!');
 });
 
 // App listens on Port 8000 for requests
